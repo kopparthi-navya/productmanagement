@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View Product by ID</title>
+    <link href="css/viewproductsbyid.css" rel="stylesheet">
+</head>
+<body>
+
+    <h2>Search Product by ID</h2>
+
+    <input type="number" id="productId" placeholder="Enter Product ID" required>
+    <button onclick="fetchProduct()">Search</button>
+
+    <div id="result" class="result-box" style="display: none;">
+        <div class="product-info" id="productDetails"></div>
+    </div>
+	<a href="index.html"><button class="back">Back</button></a>
+
+    <script src="js/viewproductbyid.js"></script>
+
+</body>
+</html>

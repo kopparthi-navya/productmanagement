@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update Product</title>
+    <link href="css/update.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h2>Update Product</h2>
+        <form id="updateForm">
+            <label for="id">Product ID:</label>
+            <input type="number" id="id" required>
+
+            <label for="name">Product Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="price">Price:</label>
+            <input type="number" id="price" step="0.01" required>
+
+            <label for="count">Count:</label>
+            <input type="number" id="count" required>
+
+            <button type="submit">Update Product</button>
+        </form>
+        <p id="responseMsg"></p>
+    </div>
+	<a href="index.html"><button class="back">Back</button></a>
+
+    <script src="js/update.js"></script>
+</body>
+</html>
